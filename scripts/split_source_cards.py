@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """
 Tách và cắt size phù hợp từ ảnh nguồn trong assets/sources/
-để tạo ảnh lá bài thay thế từ 001 đến 019 trong assets/cards/.
+để tạo ảnh lá bài thay thế từ 001 đến 055 trong assets/cards/.
 
 Nguồn:
   - assets/sources/001.png      -> assets/cards/1.png
   - assets/sources/002-010.png  -> assets/cards/2.png .. 10.png (lưới 3x3)
   - assets/sources/011-019.png  -> assets/cards/11.png .. 19.png (lưới 3x3)
+  - assets/sources/020-028.png  -> assets/cards/20.png .. 28.png (lưới 3x3)
+  - assets/sources/029-037.png  -> assets/cards/29.png .. 37.png (lưới 3x3)
+  - assets/sources/038-046.png  -> assets/cards/38.png .. 46.png (lưới 3x3)
+  - assets/sources/047-055.png  -> assets/cards/47.png .. 55.png (lưới 3x3)
 """
 
 from pathlib import Path
@@ -93,7 +97,11 @@ def main():
     process_single_001()
     process_grid_sheet("002-010.png", 2)
     process_grid_sheet("011-019.png", 11)
-    print("Hoàn tất tách và thay thế ảnh lá bài từ 001 tới 019!")
+    process_grid_sheet("020-028.png", 20)
+    process_grid_sheet("029–037.png", 29)
+    process_grid_sheet("038–046.png", 38)
+    process_grid_sheet("047–055.png", 47)
+    print("Hoàn tất tách và thay thế ảnh lá bài từ 001 tới 055!")
 
 
 if __name__ == "__main__":
